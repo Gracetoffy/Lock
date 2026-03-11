@@ -1,0 +1,53 @@
+[
+    {
+        "name": "C",
+        "tag": [
+            "sharp",
+            "major"
+        ],
+        "properties": {
+            "octave": 4,
+            "duration": 0.5
+        }
+    },
+    {
+        "name": "D",
+        "tag": [
+            "minor"
+        ],
+        "properties": {
+            "octave": 3,
+            "duration": 1.0
+        }
+    },
+    {
+        "name": "A",
+        "tag": [
+            "major"
+        ],
+        "properties": {
+            "octave": 2,
+            "duration": 1.4
+        }
+    },
+    {
+        "name": "B",
+        "tag": [
+            "sharp"
+        ],
+        "properties": {
+            "octave": 4,
+            "duration": 0.5
+        }
+    },
+    {
+        "name": "E",
+        "tag": [
+            "major"
+        ],
+        "properties": {
+            "octave": 1,
+            "duration": 1.8
+        }
+    }
+]
